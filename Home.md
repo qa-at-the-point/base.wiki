@@ -1,6 +1,4 @@
-# Welcome to the QAP Knowledgebase wiki!
-
-Categories:
+Welcome to the QAP Knowledgebase wiki!
 
 - Testing
 - Quality
