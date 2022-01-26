@@ -10,7 +10,7 @@ Any "term", "phrase", "buzzword", etc., should be defined alphabetically in this
 
 _🔸 Added by `Carlos Kidman` ✏️ Last edit on `2022.01.25` 🕵🏼‍♀️ Reviewed by: `[...]`_
 
-### Description
+**Description**
 
 `Continuous Delivery` is the ability to get changes of all types—including new features, configuration changes, bug fixes, and experiments — into production, or into the hands of users, safely and quickly in a sustainable way.
 
@@ -20,14 +20,14 @@ We achieve all this by ensuring our code is always in a deployable state, even i
 
 > 💡 This is _different_ than [Continuous Deployment](#continuous-deployment) 👀
 
-### Related
+**Related**
 
 - 👀 `CI`, `CI/CD`
 - [Continuous Integration (CI)](#continuous-integration)
 - [Continuous Deployment (CD)](#continuous-deployment)
 - [DevOps](#devops)
 
-### Sources
+**Sources**
 
 - [continuousdelivery.com](https://continuousdelivery.com/)
 
@@ -35,20 +35,20 @@ We achieve all this by ensuring our code is always in a deployable state, even i
 
 _🔸 Added by `Carlos Kidman` ✏️ Last edit on `2022.01.25` 🕵🏼‍♀️ Reviewed by: `[...]`_
 
-### Description
+**Description**
 
 `Continuous deployment (CD)` is a software engineering approach in which software functionalities (like bug fixes, features) are delivered frequently through automated deployments. Continuous Delivery wants "ready" things to be in a _deployable state_ whereas Continuous Deployment will auto-deploy ready things.
 
 > 💡 This is _different_ than [Continuous Delivery](#continuous-delivery) 👀
 
-### Related
+**Related**
 
 - 👀 `CI`, `CI/CD`
 - [Continuous Delivery (CD)](#continuous-delivery)
 - [Continuous Integration (CI)](#continuous-integration)
 - [DevOps](#devops)
 
-### Sources
+**Sources**
 
 - [wikipedia.org](https://en.wikipedia.org/wiki/Continuous_deployment)
 
@@ -56,18 +56,18 @@ _🔸 Added by `Carlos Kidman` ✏️ Last edit on `2022.01.25` 🕵🏼‍♀�
 
 _🔸 Added by `Carlos Kidman` ✏️ Last edit on `2022.01.25` 🕵🏼‍♀️ Reviewed by: `[...]`_
 
-### Description
+**Description**
 
 `Continuous Integration (CI)` is a DevOps software development practice where developers regularly merge their code changes into a central repository, after which automated builds and tests are run.
 
-### Related
+**Related**
 
 - 👀 `CI`, `CI/CD`
 - [Continuous Delivery (CD)](#continuous-delivery)
 - [Continuous Deployment (CD)](#continuous-deployment)
 - [DevOps](#devops)
 
-### Sources
+**Sources**
 
 - [aws.amazon.com](https://aws.amazon.com/devops/continuous-integration/)
 
@@ -75,19 +75,19 @@ _🔸 Added by `Carlos Kidman` ✏️ Last edit on `2022.01.25` 🕵🏼‍♀�
 
 _🔸 Added by `Carlos Kidman` ✏️ Last edit on `2022.01.25` 🕵🏼‍♀️ Reviewed by: `[...]`_
 
-### Description
+**Description**
 
 A compound of development (Dev) and operations (Ops), `DevOps` is the union of people, processes, and technology to continually provide value to customers.
 
 What does DevOps mean for teams? DevOps enables formerly siloed roles—development, IT operations, quality engineering, and security—to coordinate and collaborate to produce better, more reliable products. By adopting a DevOps culture along with DevOps practices and tools, teams gain the ability to better respond to customer needs, increase confidence in the applications they build and achieve business goals faster.
 
-### Related
+**Related**
 
 - 👀 `CI`, `CI/CD`
 - [Continuous Delivery (CD)](#continuous-delivery)
 - [Continuous Deployment (CD)](#continuous-deployment)
 - [Continuous Integration](#continuous-integration)
 
-### Sources
+**Sources**
 
 - [azure.microsoft.com](https://azure.microsoft.com/en-us/overview/what-is-devops/)
