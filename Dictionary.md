@@ -1,6 +1,6 @@
 # Welcome to the QAP Dictionary!
 
-Any "term", "phrase", "buzzword", etc., should be defined alphabetically in this document. This will be our open source dictionary with definitions, examples, and sources.
+Any term, phrase, buzzword, etc., should be defined alphabetically in this document. This will be our open source dictionary with definitions, examples, and sources.
 
 > 💡 Use `CMD + f` or `CTRL + f` to quickly search and find what you're looking for 🔍
 
