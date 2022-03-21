@@ -1,4 +1,4 @@
-This YML file for GitLab Pipelines (and Chrome from the Cypress image) to run Google Lighthouse in your Continuous Integration (CI) pipelines.
+This YML file for GitLab Pipelines is used to run Google Lighthouse in your Continuous Integration (CI) pipelines.
 
 > Credit: James Sheasby Thomas
 
