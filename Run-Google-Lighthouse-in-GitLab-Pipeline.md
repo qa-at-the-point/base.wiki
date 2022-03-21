@@ -38,7 +38,7 @@ lighthouse:prod-deploy:
   extends:
     - .lighthouse
   rules:
-    - if: $CI_COMMIT_BRANCH == "master"
+    - if: $CI_COMMIT_BRANCH == "main"
       when: always
       allow_failure: true
     - when: never
