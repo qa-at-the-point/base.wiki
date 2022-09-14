@@ -1,0 +1,5 @@
+* [Agile Testing, by Lisa Crispin and Janet Gregory](https://www.amazon.com/Agile-Testing-Practical-Guide-Testers/dp/0321534468)
+* [Accelerate, by Nicole Forsgren et al](https://www.amazon.com/Accelerate-Software-Performing-Technology-Organizations/dp/1942788339)
+* [The DevOps Handbook, by Gene Kim, Jez Humble, et al](https://www.amazon.com/DevOps-Handbook-World-Class-Reliability-Organizations/dp/1942788002)
+* [Would Heu-risk it?, by Lena Wiberg](https://www.amazon.com/Would-Heu-risk-weapons-Software-Testing/dp/B09BGHYZXZ)
+* [Team Guide to Software Testability, by Ash Winter and Rob Meaney](https://www.amazon.com/Team-Guide-Software-Testability-testability/dp/1912058669)
