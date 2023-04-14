@@ -11,7 +11,8 @@ Gitpod makes it easy to jump into a repo and start coding without having to worr
 1. Create a [github.com](https://github.com) account (free) if you haven't already
 2. Create a [gitpod.io](https://gitpod.io) account (free). I recommend signing up with your GitHub account
 3. Install the Gitpod browser extension. For example, in the Chrome Browser:
-    * Go to the [Web Store (chrome.google.com/webstore/category/extensions)](https://chrome.google.com/webstore/category/extensions`)
+    * Go to the [Web Store (chrome.google.com/webstore/category/extensions)]
+(https://chrome.google.com/webstore/category/extensions`)
     * Search for `Gitpod` and install it
 
 ## Open a repo in Gitpod
@@ -22,8 +23,9 @@ With the setup complete, you can visit any repo and open it in Gitpod!
 2. Click on any repo. For example, [playwright-python](https://github.com/qa-at-the-point/playwright-python)
 
 You can open the repo in Gitpod in two different ways:
-    - Click on the green `Gitpod` button _(recommended)_
-    - Prefix the URL with `gitpod.io/#`. For example, `https://gitpod.io/#https://github.com/qa-at-the-point/playwright-python`
+
+  - Click on the green `Gitpod` button _(recommended)_
+  - Prefix the URL with `gitpod.io/#`. For example, `https://gitpod.io/#https://github.com/qa-at-the-point/playwright-python`
 
 Once opened, it will take some time for the Gitpod container to spin up with a complete setup. Once complete, you're ready to start coding!
 
