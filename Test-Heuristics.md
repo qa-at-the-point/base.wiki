@@ -1,1 +1,0 @@
-- [Test Heuristics Cheatsheet from Quality Tree (2006)](https://1iv3y5147rw9384bl74cgkcm-wpengine.netdna-ssl.com/wp-content/uploads/2011/04/testheuristicscheatsheetv1.pdf)
