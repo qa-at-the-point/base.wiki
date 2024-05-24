@@ -1,5 +1,4 @@
-* [🛑 Prerequisites](#prerequisites)
-* [📝 Homework](#homework)
+In this first class workshop, we focused on doing our "one-time" setup of this project and writing some initial tests with Playwright.
 
 ## 🛑 Prerequisites
 
