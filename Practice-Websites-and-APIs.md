@@ -2,6 +2,12 @@ For general testing, you can really use any website for practice. For example, t
 
 > 💡 If you know of one _NOT_ on this page, please let us know and we'll get it added 😄 
 
+## Andy Knight (aka Automation Panda 🐼)
+
+Pandy actually created a really helpful list years ago that is really helpful!
+
+> 🔗 [Practice Test Automation with these demo sites](https://automationpanda.com/2021/12/29/want-to-practice-test-automation-try-these-demo-sites/)
+
 ## Websites
 
 * [OrangeHRM](https://opensource-demo.orangehrmlive.com/) - A full-on demo of a Human Resources Management (HRM) app with lots of functionality! This is a great website to practice testing and automation.
